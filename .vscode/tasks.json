@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Trading Bot Interactive",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"src/bot.py",
+				"--interactive"
+			],
+			"group": "build",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
